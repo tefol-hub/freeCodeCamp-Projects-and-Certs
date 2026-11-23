@@ -118,3 +118,8 @@
 * [Spinal Case Converter](./Javascript-Certification/spinal-case-converter) - [Live Demo](https://tefol-hub.github.io/freeCodeCamp-Projects-and-Certs/Javascript-Certification/spinal-case-converter/) | A string formatting utility converting camelCase, snake_case, and spaced strings into hyphen-separated lowercase spinal case using regex assertions.
 * [Pig Latin Translator](./Javascript-Certification/pig-latin) - [Live Demo](https://tefol-hub.github.io/freeCodeCamp-Projects-and-Certs/Javascript-Certification/pig-latin/) | A linguistic transformation tool converting English words into Pig Latin based on vowel and consonant cluster positions using regular expression capture groups.
 * [Smart Word Replacement Function](./Javascript-Certification/smart-word-replacement) - [Live Demo](https://tefol-hub.github.io/freeCodeCamp-Projects-and-Certs/Javascript-Certification/smart-word-replacement/) | A search-and-replace string utility that preserves initial character casing via regex matching.
+
+### 📋 Form Validation
+> 📖 **Study & Revision Resource:** [Form Validation with JavaScript Summary](https://www.freecodecamp.org/learn/javascript-v9/review-form-validation-with-javascript/review-form-validation-with-javascript)
+
+* [Customer Complaint Form](./Javascript-Certification/customer-complaint-form) - [Live Demo](https://tefol-hub.github.io/freeCodeCamp-Projects-and-Certs/Javascript-Certification/customer-complaint-form/) | A multi-field complaint form validating patterns, numbers, required selections, and conditional descriptions via `validateForm()` and `isValid()`.
