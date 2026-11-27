@@ -123,3 +123,8 @@
 > 📖 **Study & Revision Resource:** [Form Validation with JavaScript Summary](https://www.freecodecamp.org/learn/javascript-v9/review-form-validation-with-javascript/review-form-validation-with-javascript)
 
 * [Customer Complaint Form](./Javascript-Certification/customer-complaint-form) - [Live Demo](https://tefol-hub.github.io/freeCodeCamp-Projects-and-Certs/Javascript-Certification/customer-complaint-form/) | A multi-field complaint form validating patterns, numbers, required selections, and conditional descriptions via `validateForm()` and `isValid()`.
+
+### 📅 Dates
+> 📖 **Study & Revision Resource:** [JavaScript Dates Summary](https://www.freecodecamp.org/learn/javascript-v9/review-javascript-dates/review-javascript-dates)
+
+* [Date Conversion Program](./Javascript-Certification/date-conversion) - [Live Demo](https://tefol-hub.github.io/freeCodeCamp-Projects-and-Certs/Javascript-Certification/date-conversion/) | A JavaScript utility formatting `Date` objects into `MM/DD/YYYY` and `Month Day, Year` strings using the `en-US` locale.
